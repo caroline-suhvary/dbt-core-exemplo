@@ -1,0 +1,11 @@
+dbt_example:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: dbt-core-uc
+      dataset: "{{ env_var('DBT_DBNAME', 'dbt_1') }}"
+      threads: 4
+      keyfile: C:\Users\carol\Downloads\visual_studio_code\Udemy\DBT_TiagoLinhares\json-do-gcp\dbt-core-uc-654b09afe666.json
+
